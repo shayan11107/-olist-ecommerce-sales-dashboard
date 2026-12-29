@@ -1,1 +1,1 @@
-# -olist-ecommerce-sales-dashboard
+End-to-end e-commerce analytics project turning SQL Server exports of the Olist dataset into a clean Excel dashboard. Includes Olist_Sales_Dashboard_Completed.xlsx with a Dashboard tab (title banner, formula-linked KPI cards for Gross Revenue, Freight Value, Line Items, and Freight % of Revenue, plus Line, Clustered Bar, and Stacked Bar charts) and a PivotTables summary sheet. Native Excel 2010 order_year and category_english slicers can be attached directly to the PivotTables in desktop Excel.
